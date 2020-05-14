@@ -5,3 +5,4 @@ Currently this wiki just to hold relevant information related to jasspa's microe
 
 A very useful link: http://texteditors.org/cgi-bin/wiki.pl?JASSPA_MicroEmacs
 
+AUR package of jasspa microemacs: https://aur.archlinux.org/packages/jasspa-me/
